@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Birds of Socotra | Socotra Experience</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <style>
+    body { font-family: 'Poppins', sans-serif; margin: 0; background: #fff; color: #333; line-height: 1.7; }
+
+    .hero-section {
+      position: relative;
+      height: 50vh;
+      overflow: hidden;
+    }
+
+    .hero-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(0.7);
+    }
+
+    .hero-content {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      text-align: center;
+      color: white;
+    }
+
+    .hero-content h1 {
+      font-size: 2.8rem;
+      margin: 0;
+    }
+
+    .section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 3rem 1.5rem;
+    }
+
+    .section h2 {
+      color: #003366;
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    .bird-box {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      margin-bottom: 2.5rem;
+      align-items: center;
+    }
+
+    .bird-img {
+      flex: 1 1 300px;
+      max-width: 350px;
+      border-radius: 10px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    }
+
+    .bird-info {
+      flex: 2 1 400px;
+    }
+
+    .bird-info h3 {
+      color: #0077cc;
+      margin-top: 0;
+    }
+
+    ul {
+      padding-left: 1.5rem;
+    }
+
+    li {
+      margin-bottom: 0.5rem;
+    }
+
+    .cta-section {
+      text-align: center;
+      padding: 3rem 1rem;
+      background: #003366;
+      color: white;
+    }
+
+    .cta-section a.btn {
+      background: #25D366;
+      padding: 0.9rem 1.5rem;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+      display: inline-block;
+      margin-top: 1rem;
+    }
+
+    @media (max-width: 768px) {
+      .bird-box {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .bird-img {
+        width: 100%;
+      }
+    }
+
+     .corner {
+      position: absolute;
+      width: 30px;
+      height: 30px;
+      background: #f26522;
+    }
+    .corner.br {
+      bottom: -10px;
+      right: -10px;
+      background: #00a2e8;
+    }
+    .corner.tl {
+      top: -10px;
+      left: -10px;
+    }
+
+    .floating-buttons {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      z-index: 999;
+    }
+    .floating-buttons a {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: #25d366;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 22px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      transition: background 0.3s;
+    }
+    .floating-buttons a.instagram {
+      background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <div id="header"></div>
+  <script src="assets/js/header.js"></script>
+
+  
+ <div class="floating-buttons">
+    <a href="https://wa.me/967777510645" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    <a href="https://www.instagram.com" target="_blank" class="instagram"><i class="fab fa-instagram"></i></a>
+  </div>
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <img src="assets/images/6.jpg" alt="Birds of Socotra" class="hero-img">
+    <div class="hero-content">
+      <h1>Birds of Socotra</h1>
+      <p>Discover rare and endemic birds of the island</p>
+    </div>
+  </section>
+
+  <!-- Endemic Birds -->
+  <section class="section">
+    <h2>Endemic Birds of Socotra</h2>
+
+    <div class="bird-box">
+      <img src="assets/images/2.webp" class="bird-img" alt="Socotra Starling">
+      <div class="bird-info">
+        <h3>1. Socotra Starling (Onychognathus frater)</h3>
+        <p>This glossy black bird with purple hues thrives near palm groves and human settlements. Known for its melodious call, it builds nests in walls and cliffs and feeds on dates and insects.</p>
+      </div>
+    </div>
+
+    <div class="bird-box">
+      <img src="assets/images/1.webp" class="bird-img" alt="Socotra Sunbird">
+      <div class="bird-info">
+        <h3>2. Socotra Sunbird (Chalcomitra balfouri)</h3>
+        <p>A shimmering nectar-feeder with fast, hummingbird-like wingbeats. Males display vibrant plumage and are seen hovering around Dragon Blood and Bottle trees.</p>
+      </div>
+    </div>
+
+    <div class="bird-box">
+      <img src="assets/images/3.webp" class="bird-img" alt="Golden-winged Grosbeak">
+      <div class="bird-info">
+        <h3>3. Socotra Golden-winged Grosbeak (Rhynchostruthus socotranus)</h3>
+        <p>This striking bird has golden wings and a thick beak adapted for cracking seeds. It inhabits mountain woodlands and is vulnerable due to shrinking habitat.</p>
+      </div>
+    </div>
+
+    <div class="bird-box">
+      <img src="assets/images/4.webp" class="bird-img" alt="Socotra Bunting">
+      <div class="bird-info">
+        <h3>4. Socotra Bunting (Emberiza socotrana)</h3>
+        <p>A rare and elusive bird, typically found in rocky highlands and remote valleys. Its subtle coloration helps it blend into the arid landscape.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Migratory Birds -->
+  <section class="section">
+    <h2>Migratory & Visiting Birds</h2>
+    <p>During migration seasons, Socotra welcomes numerous bird species that stop over for rest and food.</p>
+    <ul>
+      <li><strong>Osprey:</strong> Large raptor often seen diving for fish along the coast.</li>
+      <li><strong>Grey Heron:</strong> Roams around wetlands and freshwater streams.</li>
+      <li><strong>European Hoopoe:</strong> Recognizable by its unique crest and 'hoo-hoo' call.</li>
+      <li><strong>Greater Flamingo:</strong> Occasionally spotted in shallow lagoons.</li>
+    </ul>
+  </section>
+
+  <!-- Tips -->
+  <section class="section">
+    <h2>Birdwatching Tips in Socotra</h2>
+    <ul>
+      <li>🗓️ Best Season: October to April (ideal weather & bird activity).</li>
+      <li>📍 Top Spots: Homhil, Dihamri, Wadi Ayhaft, Dixam Plateau.</li>
+      <li>📷 Gear: Zoom camera, binoculars, notebook, and sun protection.</li>
+      <li>👣 Respect nature: Avoid disturbing nesting birds or their habitats.</li>
+    </ul>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <h2>Want to Explore Socotra's Birds?</h2>
+    <p>We offer guided birdwatching tours with local experts. Message us for custom trips!</p>
+    <a href="https://wa.me/967777510645" class="btn" target="_blank">
+      <i class="fab fa-whatsapp"></i> Contact on WhatsApp
+    </a>
+  </section>
+
+  <!-- Footer -->
+  <div id="footer"></div>
+  <script src="assets/js/footer.js"></script>
+</body>
+</html>

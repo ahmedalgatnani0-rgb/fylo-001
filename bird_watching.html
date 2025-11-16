@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bird Watching | Experience Socotra</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <style>
+    body { margin: 0; font-family: 'Poppins', sans-serif; color: #333; }
+
+    .hero {
+      height: 60vh;
+      background: url("assets/images/so.jpg") center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+    }
+
+    .breadcrumb {
+      background: #e44c00;
+      color: white;
+      padding: 0.75rem 1rem;
+      font-size: 0.95rem;
+    }
+
+    .breadcrumb a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .section {
+      padding: 4rem 1rem;
+      background-size: cover;
+      background-position: center;
+    }
+
+    .section-content {
+      max-width: 1000px;
+      margin: auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 2rem;
+    }
+
+    .text-block {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .text-block h2 {
+      color: #003366;
+    }
+
+    .img-frame {
+      position: relative;
+      max-width: 450px;
+    }
+
+    .img-frame img {
+      width: 100%;
+      border-radius: 8px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .img-frame::before, .img-frame::after {
+      content: "";
+      position: absolute;
+      width: 60px;
+      height: 60px;
+      z-index: 0;
+    }
+
+    .img-frame::before {
+      top: -10px;
+      left: -10px;
+      background: #4caf50;
+    }
+
+    .img-frame::after {
+      bottom: -10px;
+      right: -10px;
+      background: #fbc02d;
+    }
+
+    @media (max-width: 768px) {
+      .section-content { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <div id="header"></div>
+  <script src="assets/js/header.js"></script>
+
+  <!-- Hero -->
+  <div class="hero">
+    <h1>Bird Watching</h1>
+  </div>
+
+  <!-- Breadcrumb -->
+  <div class="breadcrumb">
+    <a href="index.html">Home</a> » <b>Bird Watching</b>
+  </div>
+
+  <!-- Introduction -->
+  <section class="section" style="background-image: url('assets/images/sky.jpg');">
+    <div class="section-content">
+      <div class="text-block" style="color: white;">
+        <h2>🕊️ Paradise for Bird Lovers</h2>
+        <p>
+          With over 190 bird species and 7 endemics found nowhere else on Earth, Socotra is a hidden gem for ornithologists and nature photographers. From coastal cliffs to inland plateaus, birdlife is vibrant, diverse, and surprisingly accessible.
+        </p>
+      </div>
+      <div class="img-frame">
+        <img src="assets/images/so.jpg" alt="Socotra bird">
+      </div>
+    </div>
+  </section>
+
+  <!-- Endemic Species -->
+  <section class="section" style="background-image: url('assets/images/socotra.jpg'); color: white;">
+    <div class="section-content">
+      <div class="text-block" style="color: white;">
+        <h2>🌿 Unique Birds of Socotra</h2>
+        <ul>
+          <li>Socotra Starling <em>(Onychognathus frater)</em></li>
+          <li>Socotra Warbler <em>(Incana incana)</em></li>
+          <li>Socotra Sunbird <em>(Chalcomitra balfouri)</em></li>
+          <li>Socotra Sparrow <em>(Passer insularis)</em></li>
+          <li>Socotra Bunting <em>(Emberiza socotrana)</em></li>
+        </ul>
+        <p>Photographers love the early morning light and calm sea breeze. Don’t forget your binoculars!</p>
+      </div>
+      <div class="img-frame">
+        <img src="assets/images/2.webp" alt="Socotra endemic birds">
+      </div>
+    </div>
+  </section>
+
+  <!-- Best Viewing Locations -->
+  <section class="section" style="background-image: url('assets/images/bg/trees.jpg');">
+    <div class="section-content">
+      <div class="text-block">
+        <h2>📍 Where to Go Birdwatching</h2>
+        <ul>
+          <li><strong>Homhil Plateau:</strong> Forested cliffs with many endemic species</li>
+          <li><strong>Detwah Lagoon:</strong> Coastal water birds and herons</li>
+          <li><strong>Qaria Village:</strong> Agricultural zones with high bird activity</li>
+          <li><strong>DiHamri:</strong> Combine snorkeling and birdwatching in one trip!</li>
+        </ul>
+      </div>
+      <div class="img-frame">
+        <img src="assets/images/4.webp" alt="Best bird watching in Socotra">
+      </div>
+    </div>
+  </section>
+
+  <!-- Migratory Birds -->
+  <section class="section" style="background-image: url('assets/images/sky.jpg'); color: white;">
+    <div class="section-content">
+      <div class="text-block">
+        <h2>🕊️ Migratory Wonders</h2>
+        <p>
+          During autumn and spring, Socotra becomes a vital stopover for migratory birds such as:
+        </p>
+        <ul>
+          <li>European Bee-eaters</li>
+          <li>White Storks</li>
+          <li>Various Waders and Shorebirds</li>
+        </ul>
+        <p>
+          These migrations add color and variety to the already-rich bird diversity of the island.
+        </p>
+      </div>
+      <div class="img-frame">
+        <img src="assets/images/1.webp" alt="Migratory birds">
+      </div>
+    </div>
+  </section>
+
+  <!-- Ethics & Conservation -->
+  <section class="section" style="background-image: url('assets/images/bg/earth.jpg');">
+    <div class="section-content">
+      <div class="text-block">
+        <h2>✅ Respect & Conservation</h2>
+        <ul>
+          <li>Do not disturb nesting birds or habitats.</li>
+          <li>Use telephoto lenses to avoid getting too close.</li>
+          <li>Minimize noise and sudden movements.</li>
+          <li>Follow your guide’s instructions and respect protected areas.</li>
+        </ul>
+        <p>
+          Your respectful behavior helps preserve Socotra’s rare birds for generations to come.
+        </p>
+      </div>
+      <div class="img-frame">
+        <img src="assets/images/66.webp" alt="Bird conservation">
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <div id="footer"></div>
+  <script src="assets/js/footer.js"></script>
+
+</body>
+</html>

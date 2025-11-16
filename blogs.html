@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Blog | Experience Socotra</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <style>
+    body { margin: 0; font-family: 'Poppins', sans-serif; background-color: #f9f9f9; }
+
+    .hero {
+      height: 60vh;
+      background: url("assets/images/arh2.jpg") center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+    }
+
+    .breadcrumb {
+      background: #f26522;
+      color: white;
+      padding: 1rem 2rem;
+      font-size: 0.95rem;
+    }
+
+    .breadcrumb a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .blog-container {
+      max-width: 1200px;
+      margin: 3rem auto;
+      padding: 0 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      justify-content: center;
+    }
+
+    .blog-card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+      overflow: hidden;
+      width: 350px;
+      transition: 0.3s ease;
+    }
+
+    .blog-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .blog-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .blog-content {
+      padding: 1.5rem;
+    }
+
+    .blog-content h3 {
+      margin-top: 0;
+      color: #003366;
+    }
+
+    .blog-meta {
+      font-size: 0.85rem;
+      color: #777;
+      margin-bottom: 0.5rem;
+    }
+
+    .blog-content p {
+      color: #444;
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    .blog-content a {
+      display: inline-block;
+      margin-top: 1rem;
+      text-decoration: none;
+      color: #f26522;
+      font-weight: bold;
+    }
+
+    .corner.br {
+      bottom: -10px;
+      right: -10px;
+      background: #00a2e8;
+    }
+    .corner.tl {
+      top: -10px;
+      left: -10px;
+    }
+
+     .pricing-section {
+      background: #f9f9f9;
+      padding: 3rem 1rem;
+    }
+    .pricing-content {
+      max-width: 800px;
+      margin: auto;
+      font-size: 1rem;
+      line-height: 1.8;
+      white-space: pre-line;
+    }
+    .pricing-content h2 {
+      text-align: center;
+      color: #003366;
+    }
+    .whatsapp-button {
+      display: block;
+      margin: 2rem auto 0;
+      background: #25D366;
+      color: white;
+      padding: 0.8rem 1.5rem;
+      text-align: center;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      max-width: 300px;
+    }
+     .corner {
+      position: absolute;
+      width: 30px;
+      height: 30px;
+      background: #f26522;
+    }
+    .corner.br {
+      bottom: -10px;
+      right: -10px;
+      background: #00a2e8;
+    }
+    .corner.tl {
+      top: -10px;
+      left: -10px;
+    }
+
+    .floating-buttons {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      z-index: 999;
+    }
+    .floating-buttons a {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: #25d366;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 22px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      transition: background 0.3s;
+    }
+    .floating-buttons a.instagram {
+      background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+    }
+  </style>
+</head>
+<body>
+
+<!-- Header -->
+<div id="header"></div>
+<script src="assets/js/header.js"></script>
+
+
+ <div class="floating-buttons">
+    <a href="https://wa.me/967777510645" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    <a href="https://www.instagram.com" target="_blank" class="instagram"><i class="fab fa-instagram"></i></a>
+  </div>
+<!-- Hero -->
+<div class="hero">
+  <h1>Our Blog</h1>
+</div>
+
+<!-- Breadcrumb -->
+<div class="breadcrumb">
+  <a href="index.html">Home</a> » <b>Blog</b>
+</div>
+
+<!-- Blog Cards -->
+<div class="blog-container">
+
+  <!-- Blog 1 -->
+  <div class="blog-card">
+    <img src="assets/images/landmarks.jpg" alt="Dragon Blood Tree">
+    <div class="blog-content">
+      <div class="blog-meta">🗓️ 1 July 2025</div>
+      <h3>The Iconic Dragon Blood Tree</h3>
+      <p>Discover the rich history and ecological role of Socotra’s most famous symbol: the Dragon’s Blood Tree...</p>
+      <a href="dragon_blog.html">Read More →</a>
+    </div>
+  </div>
+
+  <!-- Blog 2 -->
+  <div class="blog-card">
+    <img src="assets/images/detwoh.jpg" alt="Detwah Lagoon">
+    <div class="blog-content">
+      <div class="blog-meta">🗓️ 5 July 2025</div>
+      <h3>Detwah Lagoon: Heaven on Earth</h3>
+      <p>Walk along pristine sands, swim in turquoise waters, and meet the legendary Abdullah the Caveman...</p>
+      <a href="detwah_blog.html">Read More →</a>
+    </div>
+  </div>
+
+  <!-- Blog 3 -->
+  <div class="blog-card">
+    <img src="assets/images/ECO_frindly.webp" alt="Eco Travel Socotra">
+    <div class="blog-content">
+      <div class="blog-meta">🗓️ 10 July 2025</div>
+      <h3>Eco-Adventures in Socotra</h3>
+      <p>Explore how to travel responsibly in Socotra — from reef-safe sunscreen to supporting local guides...</p>
+      <a href="ECO.html">Read More →</a>
+    </div>
+  </div>
+
+</div>
+
+<!-- Footer -->
+<div id="footer"></div>
+<script src="assets/js/footer.js"></script>
+
+</body>
+</html>

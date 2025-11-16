@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Socotra | Experience Socotra</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <style>
+    body { font-family: 'Poppins', sans-serif; margin: 0; background: #fff; color: #333; }
+
+    .hero-image-container {
+      position: relative;
+      width: 100%;
+      height: 60vh;
+      background-image: url("assets/images/pec17.jpg");
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+    }
+
+    .hero-image-container h1 {
+      font-size: 3rem;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+    }
+
+    .breadcrumb {
+      background: #e44c00;
+      color: white;
+      padding: 0.75rem 1rem;
+      font-size: 0.95rem;
+    }
+
+    .breadcrumb a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .breadcrumb b {
+      font-weight: bold;
+    }
+
+    .section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 2rem 1rem;
+    }
+
+    .section h2 {
+      color: #003366;
+      margin-bottom: 1rem;
+    }
+
+    .section p {
+      line-height: 1.8;
+      margin-bottom: 1.2rem;
+    }
+
+    .info-block {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-bottom: 3rem;
+    }
+
+    .info-block img {
+      max-width: 100%;
+      border-radius: 8px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .img-frame {
+      position: relative;
+      width: 100%;
+      max-width: 450px;
+      margin: 0 auto;
+    }
+
+    .img-frame::before,
+    .img-frame::after {
+      content: "";
+      position: absolute;
+      width: 60px;
+      height: 60px;
+      z-index: 0;
+    }
+
+    .img-frame::before {
+      top: -10px;
+      left: -10px;
+      background-color: #ff6b00;
+    }
+
+    .img-frame::after {
+      bottom: -10px;
+      right: -10px;
+      background-color: #007bff;
+    }
+
+    .info-text {
+      flex: 1;
+      padding: 1rem 2rem;
+      min-width: 300px;
+    }
+
+    @media (max-width: 768px) {
+      .info-block {
+        flex-direction: column;
+      }
+
+      .info-text {
+        padding: 1rem 0;
+      }
+    }
+
+     .corner {
+      position: absolute;
+      width: 30px;
+      height: 30px;
+      background: #f26522;
+    }
+    .corner.br {
+      bottom: -10px;
+      right: -10px;
+      background: #00a2e8;
+    }
+    .corner.tl {
+      top: -10px;
+      left: -10px;
+    }
+
+    .floating-buttons {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      z-index: 999;
+    }
+    .floating-buttons a {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: #25d366;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 22px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      transition: background 0.3s;
+    }
+    .floating-buttons a.instagram {
+      background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <div id="header"></div>
+  <script src="assets/js/header.js"></script>
+
+
+  
+ <div class="floating-buttons">
+    <a href="https://wa.me/967777510645" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    <a href="https://www.instagram.com" target="_blank" class="instagram"><i class="fab fa-instagram"></i></a>
+  </div>
+  
+  <!-- Hero Image -->
+  <div class="hero-image-container">
+    <h1>About Socotra</h1>
+  </div>
+
+  <!-- Breadcrumb -->
+  <div class="breadcrumb">
+    <a href="index.html">Home</a> » <b>About Socotra</b>
+  </div>
+
+  <!-- Main Content -->
+  <section class="section">
+    <h2>🌍 Socotra Island: Nature’s Hidden Masterpiece</h2>
+    <p>Socotra Island, often called the "Galapagos of the Indian Ocean," is a truly extraordinary destination unlike anywhere else on Earth. Isolated in the Arabian Sea, this ancient island boasts a surreal landscape filled with rare plants and animals found nowhere else — some of which have existed for millions of years. Shaped by legends, including tales of the mythical phoenix, Socotra captivates with both mystery and beauty.</p>
+    <p>Positioned at the crossroads of Africa, Asia, and Arabia, the island is a living museum of biodiversity, where unique dragon blood trees, bottle-shaped succulents, and endemic wildlife thrive in harmony. Whether exploring its pristine beaches, limestone caves, or rugged mountains, visitors to Socotra step into a timeless world — raw, untouched, and truly unforgettable.</p>
+
+    <!-- تاريخ سقطرى -->
+    <div class="info-block">
+      <div class="img-frame">
+        <img src="assets/images/pec16.jpg" alt="Socotra History">
+      </div>
+      <div class="info-text">
+        <h2>🏺 The History of Socotra</h2>
+        <p>Socotra’s name is believed to derive from the Sanskrit “Dvipa Sukhadhara,” meaning “Island of Bliss.” Historically referenced by the Greeks, Romans, and Arabs, the island was a critical stopover in ancient trade routes for frankincense, myrrh, and other spices. Christianity reached the island early, and ancient inscriptions in caves bear witness to diverse civilizations that passed through. Socotra remained relatively isolated, preserving its language and customs for centuries.</p>
+      </div>
+    </div>
+
+    <!-- ثقافة سقطرى -->
+    <div class="info-block">
+      <div class="img-frame">
+        <img src="assets/images/people.png" alt="Socotri Culture">
+      </div>
+      <div class="info-text">
+        <h2>🧕 Socotri Culture</h2>
+        <p>The people of Socotra speak the unique Soqotri language, a member of the ancient South Arabian language family. Life on the island is simple and deeply rooted in tradition. Music, poetry, and storytelling remain central, especially during community gatherings and weddings. Fishing and herding goats are primary livelihoods, and traditional dwellings built from natural stone still stand across the villages.</p>
+      </div>
+    </div>
+
+    <!-- طيور سقطرى النادرة -->
+    <div class="info-block">
+      <div class="img-frame">
+        <img src="assets/images/so.jpg" alt="Rare Birds of Socotra">
+      </div>
+      <div class="info-text">
+        <h2>🐦 Rare Birds of Socotra</h2>
+        <p>Socotra is home to more than 200 species of birds, with at least 7 endemic species such as the Socotra sunbird, Socotra warbler, and the Socotra starling. The island serves as a critical stopover for migratory birds as well. Its remote environment, minimal human interference, and rich vegetation make it a sanctuary for birdwatchers and conservationists.</p>
+      </div>
+    </div>
+
+    <!-- معالم سقطرى السياحية -->
+    <div class="info-block">
+      <div class="img-frame">
+        <img src="assets/images/landmarks.jpg" alt="Tourist Attractions">
+      </div>
+      <div class="info-text">
+        <h2>🗺️ Must-See Landmarks</h2>
+        <p>Visitors to Socotra can explore breathtaking sites such as Homhil Plateau with its natural infinity pools, the towering sand dunes of Arher, the unique caves of Hoq, and the turquoise shores of Detwah Lagoon. Dragon Blood Tree forests in Dixam Plateau are the crown jewel of Socotra’s landscape — surreal and majestic. Each corner of the island offers a new world to discover.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <div id="footer"></div>
+  <script src="assets/js/footer.js"></script>
+
+</body>
+</html>

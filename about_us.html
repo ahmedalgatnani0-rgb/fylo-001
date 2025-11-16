@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About Us | Experience Socotra</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <style>
+    body { font-family: 'Poppins', sans-serif; margin: 0; background: #fff; color: #333; }
+
+    .hero-image-container {
+      position: relative;
+      width: 100%;
+      height: 60vh;
+      background-image: url("assets/images/pec5.jpg"); /* استخدم اسم الصورة التي رفعتها */
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+    }
+
+    .hero-image-container h1 {
+      font-size: 3rem;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+    }
+
+    .breadcrumb {
+      background: #e44c00;
+      color: white;
+      padding: 0.75rem 1rem;
+      font-size: 0.95rem;
+    }
+
+    .breadcrumb a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .breadcrumb b {
+      font-weight: bold;
+    }
+
+    .section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 2rem 1rem;
+    }
+
+    .section h2 {
+      color: #003366;
+      margin-bottom: 1rem;
+    }
+
+    .section p {
+      line-height: 1.8;
+      margin-bottom: 1.2rem;
+    }
+
+    .option-box {
+      background: #f0f8ff;
+      padding: 1.5rem;
+      border-left: 5px solid #25D366;
+      border-radius: 6px;
+      margin-top: 2.5rem;
+    }
+
+    .option-box h2 {
+      margin-top: 0;
+      color: #025f2d;
+    }
+
+    .option-box ul {
+      padding-left: 1.5rem;
+      margin-top: 1rem;
+    }
+
+    .option-box ul li {
+      margin-bottom: 0.8rem;
+    }
+
+     .corner {
+      position: absolute;
+      width: 30px;
+      height: 30px;
+      background: #f26522;
+    }
+    .corner.br {
+      bottom: -10px;
+      right: -10px;
+      background: #00a2e8;
+    }
+    .corner.tl {
+      top: -10px;
+      left: -10px;
+    }
+
+    .floating-buttons {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      z-index: 999;
+    }
+    .floating-buttons a {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: #25d366;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 22px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      transition: background 0.3s;
+    }
+    .floating-buttons a.instagram {
+      background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <div id="header"></div>
+  <script src="assets/js/header.js"></script>
+
+  
+ <div class="floating-buttons">
+    <a href="https://wa.me/967777510645" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    <a href="https://www.instagram.com" target="_blank" class="instagram"><i class="fab fa-instagram"></i></a>
+  </div>
+  <!-- Hero Image -->
+  <div class="hero-image-container">
+    <h1>About Us</h1>
+  </div>
+
+  <!-- Breadcrumb -->
+  <div class="breadcrumb">
+    <a href="index.html">Home</a> » <b>About Us</b>
+  </div>
+
+  <!-- Main Content -->
+  <section class="section">
+    <h2>About Experience Socotra Tour Agency</h2>
+    <p><b>Rooted in heritage. Driven by passion. Inspired by nature.</b></p>
+
+    <p>At <strong>Experience Socotra Tour Agency</strong>, we believe that tourism can be more than just sightseeing — it can be a deep, authentic journey into the soul of a place.</p>
+
+    <p>Born from our island’s rich traditions and shaped by personal leadership experiences, our agency was founded with a clear vision: to share the raw beauty and cultural richness of Socotra Island with travelers seeking something real, untouched, and unforgettable.</p>
+
+    <p>Headquartered in Hadibu, Socotra, we are a fully local team offering immersive, guided tours across the island’s otherworldly landscapes — from dragon blood tree forests and crystal-clear wadis to secluded beaches and mountain trails.</p>
+
+    <p>But we don’t just guide — we share. Our team combines local expertise in traditional fishing, long-distance trekking, and Socotri cooking, giving guests hands-on experiences in every aspect of island life. We are fluent in English, and our hospitality extends beyond the itinerary, offering personalized services to ensure comfort, safety, and a true connection to the land and its people.</p>
+
+    <p>With a deep respect for our environment and heritage, Socotra Experience Agency invites you to step off the beaten path and into a living story — one where you’re not just a visitor, but a part of something extraordinary.</p>
+
+    <p><b>Come as a guest. Leave as a friend. Discover Socotra — naturally.</b></p>
+
+    <!-- Why Choose Us Section -->
+    <div class="option-box">
+      <h2>🌟 Why Choose Experience Socotra?</h2>
+      <ul>
+        <li><strong>Locally Rooted:</strong> 100% local guides who live, breathe, and love Socotra.</li>
+        <li><strong>Authentic Experiences:</strong> Dive into traditional life — from Socotri cuisine to fishing and trekking.</li>
+        <li><strong>Eco-Friendly Travel:</strong> Sustainable practices that preserve the island's fragile ecosystem.</li>
+        <li><strong>Fluent English Speakers:</strong> No barriers, only connections.</li>
+        <li><strong>Tailor-Made Tours:</strong> Flexible itineraries for solo travelers, groups, and photographers.</li>
+        <li><strong>End-to-End Support:</strong> Visa, flight, accommodation — all handled by our team.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <div id="footer"></div>
+  <script src="assets/js/footer.js"></script>
+
+</body>
+</html>

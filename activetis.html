@@ -1,0 +1,218 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>4-Day Socotra Tour | Experience Socotra</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <style>
+
+ body { font-family: 'Poppins', sans-serif; color: #333; margin: 0; }
+    .hero {
+      height: 60vh;
+      background: url("assets/images/ECO_blog.webp") center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+    }
+    .hero h1 { font-size: 3.2rem; }
+    .breadcrumb {
+      background: #f26522;
+      color: white;
+      padding: 1rem 2rem;
+      font-size: 0.95rem;
+    }
+    .breadcrumb a { color: white; text-decoration: none; }
+    .section-day {
+      display: flex;
+      flex-wrap: wrap;
+      padding: 4rem 1rem;
+      align-items: center;
+    }
+
+  section a:hover div {
+    transform: scale(1.04);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+  }
+  section a:hover img {
+    transform: scale(1.08);
+  }
+
+
+  .corner {
+      position: absolute;
+      width: 30px;
+      height: 30px;
+      background: #f26522;
+    }
+    .corner.br {
+      bottom: -10px;
+      right: -10px;
+      background: #00a2e8;
+    }
+    .corner.tl {
+      top: -10px;
+      left: -10px;
+    }
+
+    .floating-buttons {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      z-index: 999;
+    }
+    .floating-buttons a {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: #25d366;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 22px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      transition: background 0.3s;
+    }
+    .floating-buttons a.instagram {
+      background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+    }
+
+  </style>
+
+</head>
+<body>
+
+<!-- Header -->
+<div id="header"></div>
+<script src="assets/js/header.js"></script>
+
+ <div class="floating-buttons">
+    <a href="https://wa.me/967777510645" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    <a href="https://www.instagram.com" target="_blank" class="instagram"><i class="fab fa-instagram"></i></a>
+  </div>
+
+<!-- Hero -->
+<div class="hero">
+  <h1>Things To Do On Socotra Island</h1>
+</div>
+
+<!-- Breadcrumb -->
+<div class="breadcrumb">
+  <a href="index.html">Home</a>  » <b>Activities</b>
+</div>
+
+
+<section style="background:#2e2e2e;padding:60px 20px;font-family:'Poppins',sans-serif;color:#fff">
+  <div style="max-width:1200px;margin:auto;text-align:center;">
+
+    <!-- Title & Description -->
+    <h2 style="font-size:32px;font-weight:700;color:#ffffff;margin-bottom:10px;">
+      Things To Do On Socotra Island
+    </h2>
+    <p style="font-size:16px;color:#e0e0e0;max-width:900px;margin:auto;margin-bottom:50px;line-height:1.7">
+      From breathtaking hikes to crystal-clear dives, Socotra offers endless adventures.  
+      Choose up to 4 activities from the list below, and we’ll help you build the perfect journey!
+    </p>
+
+    <!-- Activities Grid -->
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:30px">
+
+      <!-- Card Template -->
+      <a href="hiking.html" target="_blank" style="text-decoration:none;color:#000">
+        <div style="background:#fff;border-radius:14px;overflow:hidden;transition:transform .3s,box-shadow .3s;">
+          <div style="overflow:hidden">
+            <img src="assets/images/ECO_frindly.webp" alt="Trekking / Hiking" style="width:100%;height:170px;object-fit:cover;transition:transform .3s;">
+          </div>
+          <div style="padding:15px;text-align:center;font-weight:600">Trekking / Hiking</div>
+        </div>
+      </a>
+
+      <a href="beaches.html" target="_blank" style="text-decoration:none;color:#000">
+        <div style="background:#fff;border-radius:14px;overflow:hidden;transition:transform .3s,box-shadow .3s;">
+          <div style="overflow:hidden">
+            <img src="assets/images/beaches1.jpg" alt="Beaches on Socotra" style="width:100%;height:170px;object-fit:cover;transition:transform .3s;">
+          </div>
+          <div style="padding:15px;text-align:center;font-weight:600">Beaches on Socotra</div>
+        </div>
+      </a>
+
+      <a href="diving.html" target="_blank" style="text-decoration:none;color:#000">
+        <div style="background:#fff;border-radius:14px;overflow:hidden;transition:transform .3s,box-shadow .3s;">
+          <div style="overflow:hidden">
+            <img src="assets/images/diving_hero.jpg" alt="Scuba Diving" style="width:100%;height:170px;object-fit:cover;transition:transform .3s;">
+          </div>
+          <div style="padding:15px;text-align:center;font-weight:600">Scuba Diving</div>
+        </div>
+      </a>
+
+      <a href="ECO.html" target="_blank" style="text-decoration:none;color:#000">
+        <div style="background:#fff;border-radius:14px;overflow:hidden;transition:transform .3s,box-shadow .3s;">
+          <div style="overflow:hidden">
+            <img src="assets/images/fish.jpg" alt="Fishing on Socotra" style="width:100%;height:170px;object-fit:cover;transition:transform .3s;">
+          </div>
+          <div style="padding:15px;text-align:center;font-weight:600">Fishing on Socotra</div>
+        </div>
+      </a>
+
+      <a href="bird_watching.html" target="_blank" style="text-decoration:none;color:#000">
+        <div style="background:#fff;border-radius:14px;overflow:hidden;transition:transform .3s,box-shadow .3s;">
+          <div style="overflow:hidden">
+            <img src="assets/images/so.jpg" alt="Bird Watching" style="width:100%;height:170px;object-fit:cover;transition:transform .3s;">
+          </div>
+          <div style="padding:15px;text-align:center;font-weight:600">Bird Watching</div>
+        </div>
+      </a>
+
+      <a href="caves.html" target="_blank" style="text-decoration:none;color:#000">
+        <div style="background:#fff;border-radius:14px;overflow:hidden;transition:transform .3s,box-shadow .3s;">
+          <div style="overflow:hidden">
+            <img src="assets/images/caves.jpg" alt="Caves Exploring" style="width:100%;height:170px;object-fit:cover;transition:transform .3s;">
+          </div>
+          <div style="padding:15px;text-align:center;font-weight:600">Caves Exploring</div>
+        </div>
+      </a>
+
+      <a href="camelback.html" target="_blank" style="text-decoration:none;color:#000">
+        <div style="background:#fff;border-radius:14px;overflow:hidden;transition:transform .3s,box-shadow .3s;">
+          <div style="overflow:hidden">
+            <img src="assets/images/pec19.jpg" alt="Camelback Ride" style="width:100%;height:170px;object-fit:cover;transition:transform .3s;">
+          </div>
+          <div style="padding:15px;text-align:center;font-weight:600">Camelback Ride</div>
+        </div>
+      </a>
+
+      <a href="dolphins.html" target="_blank" style="text-decoration:none;color:#000">
+        <div style="background:#fff;border-radius:14px;overflow:hidden;transition:transform .3s,box-shadow .3s;">
+          <div style="overflow:hidden">
+            <img src="assets/images/dolphins.png" alt="Dolphins & Boat Safaris" style="width:100%;height:170px;object-fit:cover;transition:transform .3s;">
+          </div>
+          <div style="padding:15px;text-align:center;font-weight:600">Dolphins & Boat Safaris</div>
+        </div>
+      </a>
+
+    </div>
+
+    <!-- Small Notice -->
+    <p style="font-size:14px;color:#bbb;margin-top:40px;">
+      Click any activity to view a larger version of the image or learn more.
+    </p>
+
+  </div>
+</section>
+
+
+<!-- Footer -->
+<div id="footer"></div>
+<script src="assets/js/footer.js"></script>
+
+</body>
+</html>

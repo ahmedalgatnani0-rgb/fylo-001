@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Practical Information | Experience Socotra</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <style>
+    body { margin: 0; font-family: 'Poppins', sans-serif; color: #333; }
+
+    .hero {
+      height: 60vh;
+      background: url("assets/images/pec13.jpg") center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+    }
+
+    .breadcrumb {
+      background: #e44c00;
+      color: white;
+      padding: 0.75rem 1rem;
+      font-size: 0.95rem;
+    }
+
+    .breadcrumb a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .section {
+      padding: 4rem 1rem;
+      background-size: cover;
+      background-position: center;
+    }
+
+    .section-content {
+      max-width: 1000px;
+      margin: auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 2rem;
+    }
+
+    .text-block {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .text-block h2 {
+      color: #003366;
+    }
+
+    .img-frame {
+      position: relative;
+      max-width: 450px;
+    }
+
+    .img-frame img {
+      width: 100%;
+      border-radius: 8px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .img-frame::before, .img-frame::after {
+      content: "";
+      position: absolute;
+      width: 60px;
+      height: 60px;
+      z-index: 0;
+    }
+
+    .img-frame::before {
+      top: -10px;
+      left: -10px;
+      background: #ff6b00;
+    }
+
+    .img-frame::after {
+      bottom: -10px;
+      right: -10px;
+      background: #007bff;
+    }
+
+    .list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem 3rem;
+    }
+
+    .list ul {
+      list-style: none;
+      padding-left: 1rem;
+    }
+
+    .list ul li::before {
+      content: "🟠";
+      margin-right: 0.5rem;
+    }
+
+    @media (max-width: 768px) {
+      .section-content { flex-direction: column; }
+    }
+
+    .dark-section {
+      background: url("assets/images/dark-map.png") center/cover no-repeat;
+      color: white;
+    }
+
+    .dark-section h2 {
+      color: #fff;
+    }
+
+        .corner {
+      position: absolute;
+      width: 30px;
+      height: 30px;
+      background: #f26522;
+    }
+    .corner.br {
+      bottom: -10px;
+      right: -10px;
+      background: #00a2e8;
+    }
+    .corner.tl {
+      top: -10px;
+      left: -10px;
+    }
+
+    .floating-buttons {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      z-index: 999;
+    }
+    .floating-buttons a {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: #25d366;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 22px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      transition: background 0.3s;
+    }
+    .floating-buttons a.instagram {
+      background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <div id="header"></div>
+  <script src="assets/js/header.js"></script>
+
+
+  
+ <div class="floating-buttons">
+    <a href="https://wa.me/967777510645" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    <a href="https://www.instagram.com" target="_blank" class="instagram"><i class="fab fa-instagram"></i></a>
+  </div>
+  <!-- Hero -->
+  <div class="hero">
+    <h1>Practical Information</h1>
+  </div>
+
+  <!-- Breadcrumb -->
+  <div class="breadcrumb">
+    <a href="index.html">Home</a> » <b>Practical Information</b>
+  </div>
+
+<!-- 1. How to Get to Socotra -->
+<section class="section" style="background-image: url('assets/images/sky2.jpg');">
+  <div class="section-content">
+    <div class="text-block" style="width: 100%;">
+      <h2>✈️ How to Reach Socotra Island</h2>
+      <p>Getting to Socotra requires a bit of planning, but the journey is well worth it. Here are the most reliable travel routes:</p>
+    </div>
+
+    <!-- Option 1: Abu Dhabi -->
+    <div class="section-content">
+      <div class="text-block">
+        <h3>✅ Option 1: Via Abu Dhabi, UAE (Most Popular & Reliable)</h3>
+        <p>
+          Weekly Direct Charter Flights Operated by Air Arabia<br>
+          <strong>Route:</strong> Abu Dhabi (AUH) ➡️ Socotra (SCT)<br>
+          <strong>Flight Duration:</strong> ~2.5 hours<br>
+          <strong>Schedule:</strong> Seasonal flights from October to May, usually on Fridays, Sundays, and Tuesdays<br>
+          <strong>How to Book:</strong> Tickets are not sold online. You must book through a licensed local travel agency (such as Socotra Experience), which arranges the full package—flights, visa, permits, accommodation, transportation, and guiding services.
+        </p>
+      </div>
+      <div class="img-frame">
+        <img src="assets/images/arbia.jpg" alt="Air Arabia">
+      </div>
+    </div>
+
+    <!-- Option 2: Yemenia -->
+    <div class="section-content">
+      <div class="text-block">
+        <h3>🌍 Option 2: Via Cairo or Jeddah ➡️ Aden ➡️ Socotra</h3>
+        <p>
+          Yemenia Airways flights operate from:<br>
+          • Cairo, Egypt<br>
+          • Jeddah, Saudi Arabia<br><br>
+          Connecting through Aden, Yemen, then onward to Socotra<br><br>
+          <strong>Important:</strong> These routes are less frequent and subject to change. They require:<br>
+          • A Yemeni visa
+        </p>
+      </div>
+      <div class="img-frame">
+        <img src="assets/images/yemen.webp" alt="Yemenia Airways">
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- 2. Internet & Mobile -->
+  <section class="section" style="background-image: url('assets/images/bg/internet-bg.png');">
+  <div class="section-content">
+    <div class="text-block">
+      <h2>📶 Internet & Mobile</h2>
+      <p>
+        Internet access in Socotra has improved in recent years. Some camps and key locations now offer <strong>Starlink satellite internet</strong>, providing a more stable connection. You can also use an <strong>Etisalat SIM card</strong> (purchased in Abu Dhabi) for limited coverage in towns.<br><br>
+        Our guides may provide hotspot access when available. However, we encourage travelers to enjoy a digital detox and embrace Socotra’s majestic landscapes and culture without distractions.
+      </p>
+    </div>
+    <div class="img-frame">
+      <img src="assets/images/phone.webp" alt="Internet in Socotra">
+    </div>
+  </div>
+</section>
+
+
+  <!-- 3. What to Wear -->
+ <section class="section" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('assets/images/sky.jpg') center/cover no-repeat; color: white;">
+  <div class="section-content">
+    <div class="text-block">
+      <h2>🧢 What to Wear</h2>
+      <p>
+        Socotrans are friendly and used to visitors. Modest clothing is appreciated, especially in remote areas.
+        Women are advised to cover shoulders and knees with loose-fitting clothing. Headscarves are not required but can be worn respectfully.
+      </p>
+    </div>
+    <div class="img-frame"><img src="assets/images/wear.webp" alt="What to Wear"></div>
+  </div>
+</section>
+
+<!-- When Should You Visit Socotra -->
+<section class="section" style="background: url('assets/images/sky.jpg') center/cover no-repeat; background-color: #e0f6ff;">
+  <div class="section-content" style="flex-direction: column;">
+    <h2 style="text-align: center; color: #edf2f7;">When Should You Visit Socotra?</h2>
+    <p style="text-align: center; color: #777;">The ideal time to visit Socotra is at the end of September after the monsoon season.</p>
+
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem; margin-top: 2rem;">
+
+      <div style="background: #f26522; color: white; padding: 1.5rem; border-radius: 20px; max-width: 320px;">
+        <h3>SEPTEMBER – OCTOBER</h3>
+        <p>Usually warm and windless. Great for diving, sea trips, and trekking.</p>
+      </div>
+
+      <div style="background: #f26522; color: white; padding: 1.5rem; border-radius: 20px; max-width: 320px;">
+        <h3>NOVEMBER</h3>
+        <p>Rainfalls create fast stream flows. Lush canyons and greenery.</p>
+      </div>
+
+      <div style="background: #f26522; color: white; padding: 1.5rem; border-radius: 20px; max-width: 320px;">
+        <h3>DECEMBER – JANUARY</h3>
+        <p>“Velvet” season. Trees turn green. Good for hiking, but breezy for sea activities.</p>
+      </div>
+
+      <div style="background: #f26522; color: white; padding: 1.5rem; border-radius: 20px; max-width: 320px;">
+        <h3>FEBRUARY – MARCH</h3>
+        <p>Dragon Trees bloom. Calm sea. Ideal for photos, diving, and exploring.</p>
+      </div>
+
+      <div style="background: #f26522; color: white; padding: 1.5rem; border-radius: 20px; max-width: 320px;">
+        <h3>APRIL – MAY</h3>
+        <p>Hot but calm. Great for private, comfortable tours.</p>
+      </div>
+
+      <div style="background: #f26522; color: white; padding: 1.5rem; border-radius: 20px; max-width: 320px;">
+        <h3>JUNE – JULY – AUGUST</h3>
+        <p>Monsoon winds, dusty air, rough seas. Fishing is difficult. Cooler in mountains.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- 4. What to Bring -->
+  <section class="section" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('assets/images/sky.jpg') center/cover no-repeat; color: white;">
+    <div class="section-content">
+      <div class="text-block">
+        <h2>🎒 What to Bring</h2>
+        <p>Temperatures range between 20–32°C. Light layers, breathable clothing, and basic gear are essential.</p>
+        <div class="list">
+          <ul>
+            <li>Passport (6-month validity)</li>
+            <li>Cash (USD)</li>
+            <li>Camera</li>
+            <li>Type-G adapter</li>
+            <li>3–4 shorts, 1–2 pants</li>
+            <li>Jacket/sweater</li>
+            <li>Hat/scarf</li>
+            <li>Book</li>
+          </ul>
+          <ul>
+            <li>Trekking shoes</li>
+            <li>Towel</li>
+            <li>Underwear</li>
+            <li>Insect repellent</li>
+            <li>Wipes</li>
+            <li>Toilet paper</li>
+            <li>Hand sanitizer</li>
+            <li>Sleeping bag</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Food/Drinks/Refreshments -->
+ <section class="section" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('assets/images/food.jpg') center/cover no-repeat; color: white;">
+  <div class="section-content">
+    <div class="text-block" style="z-index: 2; position: relative;">
+      <h2>🍽️ Food & Drinks</h2>
+      <p>
+        We provide three meals a day using local, fresh ingredients. Expect fish and seafood from coastal areas, and meat like chicken and goat in the mountains. Meals are complemented by Socotran-grown fruits and vegetables, fresh eggs, and homemade bread or rice.<br><br>
+        Tea is common — served with mint or milk and flavored with spices. Vegetarian options are available on request. Let us know your dietary needs and we’ll make sure to accommodate them.
+      </p>
+    </div>
+    <div class="img-frame">
+      <img src="assets/images/food.jpg" alt="Food in Socotra">
+    </div>
+  </div>
+</section>
+
+
+  <!-- 6. ECO Wild Camping -->
+  <section class="section" style="background-image: url('assets/images/sky.jpg');">
+    <div class="section-content">
+      <div class="text-block">
+        <h2>🏕️ ECO – Wild Camping</h2>
+        <p>We offer eco-style camping with personal tents, mattresses, pillows, and clean facilities. Arabic-style toilets and shaded gazebos are set up. Enjoy evenings around the fire under the stars — it's magical!</p>
+      </div>
+      <div class="img-frame">
+        <img src="assets/images/pec6.jpg" alt="Wild Camping">
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Comfort & Safety Tips -->
+  <section class="section" style="background-image: url('assets/images/bg/safety-bg.png');">
+    <div class="section-content">
+      <div class="text-block">
+        <h2>✅ Comfort & Safety Tips</h2>
+        <ul>
+          <li>Respect nature and locals.</li>
+          <li>Electricity is limited. Charge during generator hours.</li>
+          <li>Use water carefully. Showers may be rationed.</li>
+          <li>Stay hydrated and wear sunscreen.</li>
+          <li>Follow guide instructions at all times.</li>
+        </ul>
+      </div>
+      <div class="img-frame">
+        <img src="assets/images/safty.jpg" alt="Safety">
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <div id="footer"></div>
+  <script src="assets/js/footer.js"></script>
+
+</body>
+</html>

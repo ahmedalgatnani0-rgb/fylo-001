@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fishing on Socotra | Experience Socotra</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <style>
+    body { margin: 0; font-family: 'Poppins', sans-serif; color: #333; }
+
+    .hero {
+      height: 60vh;
+      background: url("assets/images/fishing_hero.jpg") center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+    }
+
+    .breadcrumb {
+      background: #e44c00;
+      color: white;
+      padding: 0.75rem 1rem;
+      font-size: 0.95rem;
+    }
+
+    .breadcrumb a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .section {
+      padding: 4rem 1rem;
+      background-size: cover;
+      background-position: center;
+    }
+
+    .section-content {
+      max-width: 1000px;
+      margin: auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 2rem;
+    }
+
+    .text-block {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .text-block h2 {
+      color: #003366;
+    }
+
+    .img-frame {
+      position: relative;
+      max-width: 450px;
+    }
+
+    .img-frame img {
+      width: 100%;
+      border-radius: 8px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .img-frame::before, .img-frame::after {
+      content: "";
+      position: absolute;
+      width: 60px;
+      height: 60px;
+      z-index: 0;
+    }
+
+    .img-frame::before {
+      top: -10px;
+      left: -10px;
+      background: #ff6b00;
+    }
+
+    .img-frame::after {
+      bottom: -10px;
+      right: -10px;
+      background: #007bff;
+    }
+
+    @media (max-width: 768px) {
+      .section-content { flex-direction: column; }
+    }
+
+     .corner {
+      position: absolute;
+      width: 30px;
+      height: 30px;
+      background: #f26522;
+    }
+    .corner.br {
+      bottom: -10px;
+      right: -10px;
+      background: #00a2e8;
+    }
+    .corner.tl {
+      top: -10px;
+      left: -10px;
+    }
+
+    .floating-buttons {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      z-index: 999;
+    }
+    .floating-buttons a {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: #25d366;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 22px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      transition: background 0.3s;
+    }
+    .floating-buttons a.instagram {
+      background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <div id="header"></div>
+  <script src="assets/js/header.js"></script>
+
+
+  
+ <div class="floating-buttons">
+    <a href="https://wa.me/967777510645" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    <a href="https://www.instagram.com" target="_blank" class="instagram"><i class="fab fa-instagram"></i></a>
+  </div>
+  
+  <!-- Hero Section -->
+  <div class="hero">
+    <h1>Fishing on Socotra</h1>
+  </div>
+
+  <!-- Breadcrumb -->
+  <div class="breadcrumb">
+    <a href="index.html">Home</a> » <b>Fishing on Socotra</b>
+  </div>
+
+  <!-- Main Section -->
+  <section class="section" style="background-image: url('assets/images/bg/sea.jpg');">
+    <div class="section-content">
+      <div class="text-block">
+        <h2>🎣 Discover the Rich Waters of Socotra</h2>
+        <p>
+          Fishing in Socotra is an unforgettable experience. Surrounded by the Arabian Sea and the Indian Ocean, the island offers abundant marine life and crystal-clear waters. Whether you're a casual angler or a seasoned fisherman, Socotra delivers rewarding moments with every cast.
+        </p>
+        <p>
+          Our guided fishing trips are perfect for sunrise or sunset adventures. You can fish from the shore or join a boat trip with locals who know the best hidden spots. Expect to catch tuna, grouper, snapper, mackerel, and sometimes even mahi-mahi.
+        </p>
+        <p>
+          All equipment can be provided upon request, and we ensure sustainable fishing practices that respect the marine ecosystem.
+        </p>
+      </div>
+      <div class="img-frame">
+        <img src="assets/images/fish.jpg" alt="Fishing Tour">
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <div id="footer"></div>
+  <script src="assets/js/footer.js"></script>
+
+</body>
+</html>

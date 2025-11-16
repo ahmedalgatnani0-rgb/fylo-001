@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trekking & Hiking | Experience Socotra</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <style>
+    body { margin: 0; font-family: 'Poppins', sans-serif; color: #333; }
+    .hero { height: 60vh; background: url("assets/images/hiking.jpg") center/cover no-repeat; display: flex; align-items: center; justify-content: center; color: white; }
+    .hero h1 { font-size: 3rem; text-shadow: 2px 2px 6px rgba(0,0,0,0.6); }
+    .breadcrumb { background: #e44c00; color: white; padding: 0.75rem 1rem; font-size: 0.95rem; }
+    .breadcrumb a { color: white; text-decoration: none; }
+    .section { padding: 4rem 1rem; background-size: cover; background-position: center; }
+    .section-content { max-width: 1000px; margin: auto; display: flex; flex-wrap: wrap; align-items: center; gap: 2rem; }
+    .text-block { flex: 1; min-width: 300px; }
+    .text-block h2 { color: #003366; }
+    .img-frame { position: relative; max-width: 450px; }
+    .img-frame img { width: 100%; border-radius: 8px; position: relative; z-index: 1; }
+    .img-frame::before, .img-frame::after { content: ""; position: absolute; width: 60px; height: 60px; z-index: 0; }
+    .img-frame::before { top: -10px; left: -10px; background: #ff6b00; }
+    .img-frame::after { bottom: -10px; right: -10px; background: #007bff; }
+    ul li::marker { color: #e44c00; }
+    @media (max-width: 768px) { .section-content { flex-direction: column; } }
+
+     .corner {
+      position: absolute;
+      width: 30px;
+      height: 30px;
+      background: #f26522;
+    }
+    .corner.br {
+      bottom: -10px;
+      right: -10px;
+      background: #00a2e8;
+    }
+    .corner.tl {
+      top: -10px;
+      left: -10px;
+    }
+
+    .floating-buttons {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      z-index: 999;
+    }
+    .floating-buttons a {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: #25d366;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 22px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      transition: background 0.3s;
+    }
+    .floating-buttons a.instagram {
+      background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+    }
+  </style>
+</head>
+<body>
+  <div id="header"></div>
+  <script src="assets/js/header.js"></script>
+
+
+  
+ <div class="floating-buttons">
+    <a href="https://wa.me/967777510645" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    <a href="https://www.instagram.com" target="_blank" class="instagram"><i class="fab fa-instagram"></i></a>
+  </div>
+  
+  <div class="hero">
+    <h1>Trekking & Hiking</h1>
+  </div>
+
+  <div class="breadcrumb">
+    <a href="index.html">Home</a> » <b>Trekking & Hiking</b>
+  </div>
+
+  <!-- Introduction -->
+  <section class="section" style="background-image: url('assets/images/sky.jpg');">
+    <div class="section-content">
+      <div class="text-block">
+        <h2>Explore Socotra on Foot</h2>
+        <p>
+          Socotra Island is a paradise for trekkers and hikers. With its dramatic mountains, limestone plateaus, deep canyons, and verdant oases, it offers some of the most diverse and breathtaking trekking experiences in the Arabian region. The island's remote paths connect hidden villages, freshwater wadis, ancient cave systems, and high peaks with panoramic views.
+        </p>
+      </div>
+      <div class="img-frame">
+        <img src="assets/images/socotra_hi.jpg" alt="Trekking in Socotra">
+      </div>
+    </div>
+  </section>
+
+  <!-- Section: Top Trekking Routes -->
+  <section class="section" style="background: #f9f9f9;">
+    <div class="section-content" style="flex-direction: column;">
+      <h2>Top Trekking Routes</h2>
+      <ul>
+        <li><strong>Homhil Plateau to Kallissan Pools:</strong> A moderate trek passing through dragon blood trees to natural freshwater pools.</li>
+        <li><strong>Scant Valley to Firmihin Forest:</strong> A challenging route offering deep canyons and dense dragon tree forests.</li>
+        <li><strong>Hoher Canyon Trek:</strong> A picturesque trek through granite gorges with dramatic rock formations.</li>
+        <li><strong>Skand Mountain Ascent:</strong> The highest point on the island (1,526 m), offering panoramic views and rare flora.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Section: What to Expect -->
+  <section class="section" style="background-image: url('assets/images/sky2.jpg'); color: rgb(26, 4, 4);">
+    <div class="section-content">
+      <div class="text-block">
+        <h2>What to Expect</h2>
+        <p>
+          Trails can be rocky and remote — you’ll often be the only one for miles. Most hikes are guided and range from a few hours to multi-day treks. Expect changing terrain: desert plateaus, limestone ridges, green wadis, and rocky ascents. Evenings are peaceful and best enjoyed under the stars.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section: What to Bring -->
+  <section class="section" style="background: #fff;">
+    <div class="section-content">
+      <div class="text-block">
+        <h2>What to Bring</h2>
+        <ul>
+          <li>Comfortable trekking shoes</li>
+          <li>Backpack with hydration pack or water bottles</li>
+          <li>Light clothing and sun protection (hat, sunscreen)</li>
+          <li>Snacks, electrolytes, and insect repellent</li>
+          <li>Flashlight/headlamp for overnight treks</li>
+        </ul>
+      </div>
+      <div class="img-frame">
+        <img src="assets/images/wear_socotra.jpg" alt="Hiking Gear">
+      </div>
+    </div>
+  </section>
+
+  <!-- Section: Local Guide Support -->
+  <section class="section" style="background: linear-gradient(rgba(223, 216, 216, 0.6), rgba(0,0,0,0.6)), url('assets/images/sky2.jpg') center/cover no-repeat; color: white;">
+    <div class="section-content">
+      <div class="text-block">
+        <h2>Our Guides</h2>
+        <p>
+          Local Socotri guides accompany you on all hikes, sharing insights about flora, fauna, and cultural landmarks. They know the island's terrain like the back of their hands and ensure safety, comfort, and authentic experiences. Most guides speak Arabic and basic English.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <div id="footer"></div>
+  <script src="assets/js/footer.js"></script>
+
+</body>
+</html>

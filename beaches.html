@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Beaches of Socotra | Experience Socotra</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css" />
+  <style>
+    body { margin: 0; font-family: 'Poppins', sans-serif; color: #333; }
+    .hero {
+      height: 60vh;
+      background: url("assets/images/hero.jpg") center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+    }
+    .hero h1 { font-size: 3rem; text-shadow: 2px 2px 6px rgba(0,0,0,0.6); }
+    .breadcrumb {
+      background: #e44c00;
+      color: white;
+      padding: 0.75rem 1rem;
+      font-size: 0.95rem;
+    }
+    .breadcrumb a { color: white; text-decoration: none; }
+    .section {
+      padding: 4rem 1rem;
+      background-size: cover;
+      background-position: center;
+    }
+    .section-content {
+      max-width: 1000px;
+      margin: auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 2rem;
+    }
+    .text-block { flex: 1; min-width: 300px; }
+    .text-block h2 { color: #003366; }
+    .img-frame {
+      position: relative;
+      max-width: 450px;
+    }
+    .img-frame img {
+      width: 100%;
+      border-radius: 8px;
+      position: relative;
+      z-index: 1;
+    }
+    .img-frame::before, .img-frame::after {
+      content: "";
+      position: absolute;
+      width: 60px;
+      height: 60px;
+      z-index: 0;
+    }
+    .img-frame::before { top: -10px; left: -10px; background: #ff6b00; }
+    .img-frame::after { bottom: -10px; right: -10px; background: #007bff; }
+    @media (max-width: 768px) {
+      .section-content { flex-direction: column; }
+    }
+
+     .corner {
+      position: absolute;
+      width: 30px;
+      height: 30px;
+      background: #f26522;
+    }
+    .corner.br {
+      bottom: -10px;
+      right: -10px;
+      background: #00a2e8;
+    }
+    .corner.tl {
+      top: -10px;
+      left: -10px;
+    }
+
+    .floating-buttons {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      z-index: 999;
+    }
+    .floating-buttons a {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: #25d366;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 22px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      transition: background 0.3s;
+    }
+    .floating-buttons a.instagram {
+      background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <div id="header"></div>
+  <script src="../assets/js/header.js"></script>
+
+
+  
+ <div class="floating-buttons">
+    <a href="https://wa.me/967777510645" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    <a href="https://www.instagram.com" target="_blank" class="instagram"><i class="fab fa-instagram"></i></a>
+  </div>
+  <!-- Hero -->
+  <div class="hero">
+    <h1>Beaches of Socotra</h1>
+  </div>
+
+  <!-- Breadcrumb -->
+  <div class="breadcrumb">
+    <a href="../index.html">Home</a> » <b>Beaches</b>
+  </div>
+
+  <!-- Section: Intro -->
+  <section class="section" style="background: #e65b0a">
+    <div class="section-content">
+      <div class="text-block">
+        <h2>🏖️ Discover Paradise</h2>
+        <p>
+          Socotra Island is home to some of the world’s most pristine and untouched beaches. With crystal-clear turquoise waters, white sand dunes, and dramatic limestone cliffs, these coastal gems offer tranquility and raw natural beauty for every kind of traveler.
+        </p>
+        <p>
+          Whether you're swimming, snorkeling, sunbathing, or simply walking along the shores, the beaches of Socotra will leave you breathless.
+        </p>
+      </div>
+      <div class="img-frame">
+        <img src="assets/images/beaches1.jpg" alt="Socotra beach">
+      </div>
+    </div>
+  </section>
+
+  <!-- Section: Detwah Lagoon -->
+  <section class="section" style="background: #fff">
+    <div class="section-content">
+      <div class="text-block">
+        <h2>🌊 Detwah Lagoon</h2>
+        <p>
+          Located near Qalansiya in the west of Socotra, Detwah Lagoon is a UNESCO-protected marine site. Its shallow, warm waters make it perfect for relaxing swims, while its tidal pools and sandbanks host unique marine life. Fisherman Abdullah, known locally as the "octopus whisperer", often guides visitors through the lagoon.
+        </p>
+      </div>
+      <div class="img-frame">
+        <img src="assets/images/detwoh.jpg" alt="Detwah Lagoon">
+      </div>
+    </div>
+  </section>
+
+  <!-- Section: Shoab Beach -->
+  <section class="section" style="background: #da8609">
+    <div class="section-content">
+      <div class="text-block">
+        <h2>🚤 Shoab Beach</h2>
+        <p>
+          Accessible only by boat from Qalansiya, Shoab Beach offers a surreal experience. The journey is part of the adventure, often accompanied by dolphins. Upon arrival, you'll find a secluded stretch of white sand framed by dramatic rock formations and vibrant marine life — ideal for snorkeling and serene solitude.
+        </p>
+      </div>
+      <div class="img-frame">
+        <img src="assets/images/shub.jpg" alt="Shoab Beach">
+      </div>
+    </div>
+  </section>
+
+  <!-- Section: Aomak Beach -->
+  <section class="section" style="background: #a39999">
+    <div class="section-content">
+      <div class="text-block">
+        <h2>🏝️ Aomak Beach</h2>
+        <p>
+          Stretching along the southern coast, Aomak Beach is known for its golden dunes that run right into the Arabian Sea. It’s a perfect camping spot for starry nights, and in the early mornings, it’s common to see crabs, birds, and fishermen at work.
+        </p>
+      </div>
+      <div class="img-frame">
+        <img src="assets/images/aomaq.webp" alt="Aomak Beach">
+      </div>
+    </div>
+  </section>
+
+  <!-- Section: Dihamri Marine Reserve -->
+  <section class="section" style="background: #f5faff">
+    <div class="section-content">
+      <div class="text-block">
+        <h2>🐠 Dihamri Marine Reserve</h2>
+        <p>
+          Located northeast of Hadibo, Dihamri is a paradise for snorkelers and marine biologists. Its coral reefs host dozens of rare fish species and underwater wonders. The beach itself is rocky but charming, with huts for overnight stays and basic facilities.
+        </p>
+      </div>
+      <div class="img-frame">
+        <img src="assets/images/dehm.jpg" alt="Dihamri Marine Reserve">
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <div id="footer"></div>
+  <script src="../assets/js/footer.js"></script>
+
+</body>
+</html>

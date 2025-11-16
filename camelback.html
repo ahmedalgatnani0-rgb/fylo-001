@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Camelback Ride | Experience Socotra</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <style>
+    body { margin: 0; font-family: 'Poppins', sans-serif; color: #333; }
+
+    .hero {
+      height: 60vh;
+      background: url("assets/images/pec3.jpg") center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+    }
+
+    .breadcrumb {
+      background: #e44c00;
+      color: white;
+      padding: 0.75rem 1rem;
+      font-size: 0.95rem;
+    }
+
+    .breadcrumb a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .section {
+      padding: 4rem 1rem;
+      background-size: cover;
+      background-position: center;
+    }
+
+    .section-content {
+      max-width: 1000px;
+      margin: auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 2rem;
+    }
+
+    .text-block {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .text-block h2 {
+      color: #003366;
+    }
+
+    .img-frame {
+      position: relative;
+      max-width: 450px;
+    }
+
+    .img-frame img {
+      width: 100%;
+      border-radius: 8px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .img-frame::before, .img-frame::after {
+      content: "";
+      position: absolute;
+      width: 60px;
+      height: 60px;
+      z-index: 0;
+    }
+
+    .img-frame::before {
+      top: -10px;
+      left: -10px;
+      background: #f26522;
+    }
+
+    .img-frame::after {
+      bottom: -10px;
+      right: -10px;
+      background: #007bff;
+    }
+
+    @media (max-width: 768px) {
+      .section-content { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <div id="header"></div>
+  <script src="assets/js/header.js"></script>
+
+  <!-- Hero -->
+  <div class="hero">
+    <h1>Camelback Ride</h1>
+  </div>
+
+  <!-- Breadcrumb -->
+  <div class="breadcrumb">
+    <a href="index.html">Home</a> » <b>Camelback Ride</b>
+  </div>
+
+  <!-- Intro Section -->
+  <section class="section" style="background-image: url('assets/images/sky2.jpg');">
+    <div class="section-content">
+      <div class="text-block" style="color: white;">
+        <h2>🐫 Experience Socotra the Bedouin Way</h2>
+        <p>
+          Embrace the rhythm of ancient life on a camelback journey across Socotra’s magical landscapes. This slow-paced, peaceful ride allows you to connect deeply with nature while exploring areas unreachable by vehicles.
+        </p>
+      </div>
+      <div class="img-frame">
+        <img src="assets/images/pec3.jpg" alt="Camel Ride">
+      </div>
+    </div>
+  </section>
+
+  <!-- Locations Section -->
+  <section class="section" style="background-image: url('assets/images/socotra.jpg');">
+    <div class="section-content">
+      <div class="text-block" style="color: white;">
+        <h2>🌄 Where to Ride</h2>
+        <ul>
+          <li><strong>Detwah Lagoon:</strong> Ride along the shores of this stunning lagoon at sunset.</li>
+          <li><strong>Qalansiyah Dunes:</strong> Glide over golden dunes on camelback, guided by locals.</li>
+          <li><strong>Dixsam Plateau:</strong> Discover dragon blood tree forests the traditional way.</li>
+          <li><strong>Remote Villages:</strong> Some treks take you deep into Socotra’s untouched villages.</li>
+        </ul>
+      </div>
+      <div class="img-frame">
+        <img src="assets/images/pec3.jpg" alt="Camel Routes">
+      </div>
+    </div>
+  </section>
+
+  <!-- Cultural Insight -->
+  <section class="section" style="background-image: url('assets/images/bg/tribe.jpg');">
+    <div class="section-content">
+      <div class="text-block">
+        <h2>🧕 Bedouin Culture & Camels</h2>
+        <p>
+          Camels are part of daily life for many Socotris, used for transport, food, and ceremony. During your ride, you may witness traditional songs, camel handling rituals, or even a Socotran folk tale shared by your guide.
+        </p>
+      </div>
+      <div class="img-frame">
+        <img src="assets/images/cul.jpg" alt="Socotri Camel Culture">
+      </div>
+    </div>
+  </section>
+
+  <!-- Tips Section -->
+  <section class="section" style="background-image: url('assets/images/socotra.jpg'); color: white;">
+    <div class="section-content">
+      <div class="text-block">
+        <h2>✅ Tips for Camelback Riding</h2>
+        <ul>
+          <li>Wear long pants and closed shoes.</li>
+          <li>Carry water and sunscreen.</li>
+          <li>Let your guide adjust the saddle and pace.</li>
+          <li>Hold on gently and enjoy the sway!</li>
+          <li>Respect the animals — no shouting or sudden moves.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <div id="footer"></div>
+  <script src="assets/js/footer.js"></script>
+
+</body>
+</html>

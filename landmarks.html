@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Island Landmarks | Socotra Experience</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css"/>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #fff;
+      color: #333;
+    }
+    .video-banner {
+      position: relative;
+      width: 100%;
+      height: 60vh;
+      overflow: hidden;
+    }
+    .video-banner video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .video-banner .overlay {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0, 0, 0, 0.4);
+    }
+    .video-banner .text-content {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: white;
+      text-align: center;
+      z-index: 2;
+    }
+    .video-banner .text-content h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+    .video-banner .text-content p {
+      font-size: 1.1rem;
+    }
+
+    .section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 3rem 1rem;
+    }
+    .section h2 {
+      text-align: center;
+      color: #007744;
+      margin-bottom: 1.5rem;
+    }
+    .section img {
+      display: block;
+      width: 100%;
+      max-width: 800px;
+      margin: 2rem auto;
+      border-radius: 12px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    }
+    .section p {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      text-align: justify;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <div id="header"></div>
+  <script src="assets/js/header.js"></script>
+
+  <!-- Video Hero -->
+  <div class="video-banner">
+    <video autoplay muted loop>
+      <source src="assets/images/landmarks.mp4" type="video/mp4">
+    </video>
+    <div class="overlay"></div>
+    <div class="text-content">
+      <h1>Island Landmarks</h1>
+      <p>Discover the legendary landscapes of Socotra</p>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <section class="section" data-aos="fade-up">
+    <h2>Explore the Natural Icons of Socotra</h2>
+    <img src="assets/images/landmarks.jpg" alt="Landmarks of Socotra">
+
+    <p>
+      Socotra is home to some of the world’s most surreal and iconic natural landmarks. From soaring limestone plateaus to turquoise lagoons and white sand dunes, the island’s landscapes are as diverse as they are mesmerizing.
+    </p>
+    <p>
+      One of the most famous spots is <strong>Detwah Lagoon</strong>, a pristine bay surrounded by cliffs and sandy shores. It is ideal for swimming and photography due to its vivid turquoise waters and calm atmosphere.
+    </p>
+    <p>
+      Another must-see is <strong>Homhil Nature Sanctuary</strong>, which hosts natural pools overlooking the Arabian Sea. This protected area is known for its Dragon’s Blood Trees and breathtaking views.
+    </p>
+    <p>
+      Visitors also flock to <strong>Zahik and Hayf sand dunes</strong>, rolling white deserts that stretch to the sea—creating an optical illusion between land and water.
+    </p>
+    <p>
+      Other notable landmarks include <strong>Hoq Cave</strong>, one of the largest caves in Arabia, and <strong>Rosh Protected Area</strong>, home to lush green valleys and rare birds.
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <div id="footer"></div>
+  <script src="assets/js/footer.js"></script>
+
+  <!-- AOS Animation -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 1000 });
+  </script>
+
+</body>
+</html>

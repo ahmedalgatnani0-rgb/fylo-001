@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Scuba Diving | Experience Socotra</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <style>
+    body { margin: 0; font-family: 'Poppins', sans-serif; color: #333; }
+    .hero {
+      height: 60vh;
+      background: url("assets/images/diving_hero.jpg") center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+    }
+    .breadcrumb {
+      background: #e44c00;
+      color: white;
+      padding: 0.75rem 1rem;
+      font-size: 0.95rem;
+    }
+    .breadcrumb a {
+      color: white;
+      text-decoration: none;
+    }
+    .section {
+      padding: 4rem 1rem;
+    }
+    .section-content {
+      max-width: 1000px;
+      margin: auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 2rem;
+    }
+    .text-block {
+      flex: 1;
+      min-width: 300px;
+    }
+    .text-block h2 {
+      color: #003366;
+    }
+    .img-frame {
+      position: relative;
+      max-width: 450px;
+    }
+    .img-frame img {
+      width: 100%;
+      border-radius: 8px;
+      position: relative;
+      z-index: 1;
+    }
+    .img-frame::before, .img-frame::after {
+      content: "";
+      position: absolute;
+      width: 60px;
+      height: 60px;
+      z-index: 0;
+    }
+    .img-frame::before {
+      top: -10px;
+      left: -10px;
+      background: #ff6b00;
+    }
+    .img-frame::after {
+      bottom: -10px;
+      right: -10px;
+      background: #007bff;
+    }
+    @media (max-width: 768px) {
+      .section-content { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <div id="header"></div>
+  <script src="assets/js/header.js"></script>
+
+  <!-- Hero -->
+  <div class="hero">
+    <h1>Scuba Diving in Socotra</h1>
+  </div>
+
+  <!-- Breadcrumb -->
+  <div class="breadcrumb">
+    <a href="index.html">Home</a> » <a href="activities.html">Things To Do</a> » <b>Scuba Diving</b>
+  </div>
+
+  <!-- Main Content -->
+  <section class="section">
+    <div class="section-content">
+      <div class="text-block">
+        <h2>Discover Socotra's Underwater World</h2>
+        <p>
+          Socotra offers some of the most untouched and unexplored diving sites in the world. Its remote location and preserved ecosystem make it a paradise for scuba divers. Colorful coral reefs, schools of tropical fish, turtles, and even occasional dolphins can be seen beneath the waves.
+        </p>
+        <p>
+          There are multiple dive sites suited for both beginners and experienced divers. Whether you're exploring coral gardens or dramatic underwater cliffs, Socotra's marine life will leave you in awe.
+        </p>
+      </div>
+      <div class="img-frame">
+        <img src="assets/images/descover_socotra.png" alt="Scuba diving in Socotra">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background-color:#e0f6ff;">
+    <div class="section-content">
+      <div class="text-block">
+        <h2>Best Diving Seasons</h2>
+        <p>
+          The best months for diving in Socotra are <strong>October to May</strong>, when the sea is calmer and visibility is excellent. Avoid the monsoon season (June to August) due to rough waters and strong winds.
+        </p>
+        <h2>Required Gear</h2>
+        <ul>
+          <li>Mask & Snorkel</li>
+          <li>Diving fins & wetsuit</li>
+          <li>BCD & Regulator (can be rented)</li>
+          <li>Underwater camera (optional)</li>
+        </ul>
+      </div>
+      <div class="img-frame">
+        <img src="assets/images/season.jpg" alt="Diving gear">
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-content">
+      <div class="text-block">
+        <h2>Top Dive Sites in Socotra</h2>
+        <ul>
+          <li><strong>Ras Shuab:</strong> Coral gardens and reef walls</li>
+          <li><strong>Detwah Lagoon:</strong> Calm and ideal for beginners</li>
+          <li><strong>Abdulkuri Island:</strong> Clear visibility and marine diversity</li>
+          <li><strong>Qalansiya Reef:</strong> Dramatic cliffs and large pelagics</li>
+        </ul>
+        <h2>Safety & Support</h2>
+        <p>
+          We partner with local certified guides to ensure safety. Oxygen kits and basic first-aid are available at all times. All dives are preceded by briefings and weather checks.
+        </p>
+      </div>
+      <div class="img-frame">
+        <img src="assets/images/dehm.jpg" alt="Dive sites">
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <div id="footer"></div>
+  <script src="assets/js/footer.js"></script>
+
+</body>
+</html>

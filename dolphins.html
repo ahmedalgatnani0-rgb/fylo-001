@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dolphins & Boat Safaris | Experience Socotra</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <style>
+    body { margin: 0; font-family: 'Poppins', sans-serif; color: #333; }
+
+    .hero {
+      height: 60vh;
+      background: url("assets/images/dolph.jpg") center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+    }
+
+    .breadcrumb {
+      background: #e44c00;
+      color: white;
+      padding: 0.75rem 1rem;
+      font-size: 0.95rem;
+    }
+
+    .breadcrumb a {
+      color: white;
+      text-decoration: none;
+    }
+
+    .section {
+      padding: 4rem 1rem;
+      background-size: cover;
+      background-position: center;
+    }
+
+    .section-content {
+      max-width: 1000px;
+      margin: auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 2rem;
+    }
+
+    .text-block {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .text-block h2 {
+      color: #e4e7eb;
+    }
+
+    .img-frame {
+      position: relative;
+      max-width: 450px;
+    }
+
+    .img-frame img {
+      width: 100%;
+      border-radius: 8px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .img-frame::before, .img-frame::after {
+      content: "";
+      position: absolute;
+      width: 60px;
+      height: 60px;
+      z-index: 0;
+    }
+
+    .img-frame::before {
+      top: -10px;
+      left: -10px;
+      background: #00aaff;
+    }
+
+    .img-frame::after {
+      bottom: -10px;
+      right: -10px;
+      background: #ff6b00;
+    }
+
+    @media (max-width: 768px) {
+      .section-content { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <div id="header"></div>
+  <script src="assets/js/header.js"></script>
+
+  <!-- Hero -->
+  <div class="hero">
+    <h1>Dolphins & Boat Safaris</h1>
+  </div>
+
+  <!-- Breadcrumb -->
+  <div class="breadcrumb">
+    <a href="index.html">Home</a> » <b>Dolphins & Boat Safaris</b>
+  </div>
+
+  <!-- Introduction -->
+  <section class="section" style="background-image: url('assets/images/sho.jpg');">
+    <div class="section-content">
+      <div class="text-block" style="color: white;">
+        <h2>🐬 Discover Socotra’s Marine Life</h2>
+        <p>
+          Embark on a magical boat safari across the turquoise waters of Socotra. Glide along the coasts while watching playful dolphins leap beside your boat. This unforgettable experience blends nature, excitement, and tranquility in one journey.
+        </p>
+      </div>
+      <div class="img-frame">
+        <img src="assets/images/dolphins.png" alt="Dolphin in Socotra">
+      </div>
+    </div>
+  </section>
+
+  <!-- Best Locations -->
+  <section class="section" style="background-image: url('assets/images/sho.jpg'); color: white;">
+    <div class="section-content">
+      <div class="text-block" style="color: rgb(247, 247, 248);">
+        <h2>📍 Best Places to Spot Dolphins</h2>
+        <ul>
+          <li><strong>Detwah Lagoon:</strong> A peaceful bay often visited by dolphin pods in the early morning.</li>
+          <li><strong>Qalansiyah:</strong> Launch point for most dolphin safaris and snorkeling adventures.</li>
+          <li><strong>DiHamri Marine Reserve:</strong> Crystal-clear waters with coral reefs and dolphins nearby.</li>
+        </ul>
+        <p><em>Pro tip:</em> Go in the morning or late afternoon when sea life is more active!</p>
+      </div>
+      <div class="img-frame">
+        <img src="assets/images/shub.jpg" alt="Qalansiyah dolphins">
+      </div>
+    </div>
+  </section>
+
+  <!-- Dolphin Species -->
+  <section class="section" style="background-color:#1d1d1c;">
+    <div class="section-content">
+      <div class="text-block" style="color: white;">
+        <h2>🧬 Species You May Encounter</h2>
+        <p>
+          Socotra's waters are home to multiple dolphin species, including:
+        </p>
+        <ul>
+          <li>Spinner Dolphins – known for acrobatic spinning jumps</li>
+          <li>Bottlenose Dolphins – intelligent and playful</li>
+          <li>Occasional sightings of whales and large fish schools</li>
+        </ul>
+      </div>
+      <div class="img-frame">
+        <img src="assets/images/dolphins.png" alt="Socotra dolphin jump">
+      </div>
+    </div>
+  </section>
+
+  <!-- Cultural & Local Experience -->
+  <section class="section" style="background-image: url('assets/images/shub.jpg'); color: white;">
+    <div class="section-content">
+      <div class="text-block">
+        <h2>⛵ Ride with Local Fishermen</h2>
+        <p>
+          Most tours are led by local fishermen who know the sea like the back of their hand. You'll ride in traditional wooden boats and hear stories passed down through generations.
+          Support the local economy while experiencing Socotra in an authentic way!
+        </p>
+      </div>
+      <div class="img-frame">
+        <img src="assets/images/boat.jpg" alt="Local fisherman boat">
+      </div>
+    </div>
+  </section>
+
+  <!-- Tips -->
+  <section class="section" style="background-color:#288eb9;">
+    <div class="section-content">
+      <div class="text-block" style="color: rgb(228, 226, 223);">
+        <h2>✅ Safety & Sustainability</h2>
+        <ul>
+          <li>Wear a lifejacket during the entire trip.</li>
+          <li>Do not feed or chase dolphins.</li>
+          <li>Bring a waterproof camera for amazing shots!</li>
+          <li>Use reef-safe sunscreen to protect marine life.</li>
+          <li>Always listen to your local guide’s instructions.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <div id="footer"></div>
+  <script src="assets/js/footer.js"></script>
+
+</body>
+</html>

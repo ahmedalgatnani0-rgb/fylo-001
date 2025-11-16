@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Iconic Plants of Socotra | Socotra Experience</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css"/>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #fff;
+      color: #333;
+    }
+    .video-banner {
+      position: relative;
+      width: 100%;
+      height: 60vh;
+      overflow: hidden;
+    }
+    .video-banner video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .video-banner .overlay {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0, 0, 0, 0.4);
+    }
+    .video-banner .text-content {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: white;
+      text-align: center;
+      z-index: 2;
+    }
+    .video-banner .text-content h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+    .video-banner .text-content p {
+      font-size: 1.1rem;
+    }
+
+    .section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 3rem 1rem;
+    }
+    .section h2 {
+      text-align: center;
+      color: #007744;
+      margin-bottom: 1.5rem;
+    }
+    .section img {
+      display: block;
+      width: 100%;
+      max-width: 800px;
+      margin: 2rem auto;
+      border-radius: 12px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    }
+    .section p {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      text-align: justify;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <div id="header"></div>
+  <script src="assets/js/header.js"></script>
+
+  <!-- Video Hero with Text -->
+  <div class="video-banner">
+    <video autoplay muted loop>
+      <source src="assets/images/plants.mp4" type="video/mp4">
+    </video>
+    <div class="overlay"></div>
+    <div class="text-content">
+      <h1>Iconic Plants of Socotra</h1>
+      <p>Explore Socotra’s rare and otherworldly flora</p>
+    </div>
+  </div>
+
+  <!-- Content -->
+  <section class="section" data-aos="fade-up">
+    <h2>Extraordinary Flora of Socotra</h2>
+    <img src="assets/images/plants.jpg" alt="Dragon Blood Tree Socotra" />
+
+    <p>
+      Socotra Island is globally renowned for its remarkable and alien-looking plant life. Over <strong>37%</strong> of its plant species are <strong>endemic</strong>, meaning they exist nowhere else on Earth. These plants have adapted to the island’s harsh and isolated climate, creating an environment that resembles a scene from another planet.
+    </p>
+    <p>
+      The most iconic plant is the <strong>Dragon’s Blood Tree (Dracaena cinnabari)</strong>, recognized by its umbrella-shaped canopy and red sap once used as medicine and dye. Another unique species is the <strong>Desert Rose (Adenium obesum socotranum)</strong>, which grows with a bulbous base and vibrant pink flowers.
+    </p>
+    <p>
+      The island is also home to rare frankincense trees, bottle trees, and a variety of unique succulents. Many of these species grow in rocky highlands, limestone plateaus, and coastal plains, creating a visually surreal and biologically significant landscape.
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <div id="footer"></div>
+  <script src="assets/js/footer.js"></script>
+
+  <!-- AOS Animation -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 1000 });
+  </script>
+
+</body>
+</html>
